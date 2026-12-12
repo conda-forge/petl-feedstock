@@ -1,6 +1,6 @@
 {% set name = "petl" %}
-{% set version = "1.8.1" %}
-{% set sha256 = "76a6aa26aa388609f44b82889c48527f080b872aedf16c3d6e720b96be3d6209" %}
+{% set version = "1.8.2" %}
+{% set sha256 = "c1fbb1a421a60da19c6b4faabe5811e7ca791b396be833a5dad7ee367af4b13f" %}
 
 ## github.com/petl-developers/petl-feedstock
 
